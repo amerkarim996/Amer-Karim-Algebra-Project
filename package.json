@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-algebra-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The binomial theorem from the Thanawiya algebra sheet, with exact coefficients and a compound-interest application, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node test.js && node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
