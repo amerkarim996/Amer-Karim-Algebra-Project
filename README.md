@@ -4,7 +4,7 @@ One page for the binomial theorem as the Thanawiya algebra sheet treats it:
 expand (axᵖ + bx^q)ⁿ, read off a single coefficient, and see the expansion used
 on a compound-interest question. The page is in Arabic, like the book.
 
-Live page: <https://amerkarim114-hab.github.io/Amer-Karim-Algebra-Project/>
+Live page: <https://amerkarim996.github.io/Amer-Karim-Algebra-Project/>
 
 ## What it does
 
@@ -34,7 +34,7 @@ Both suites run in CI on Node 18, 20 and 22.
 ## Run it
 
 ```sh
-git clone https://github.com/amerkarim114-hab/Amer-Karim-Algebra-Project.git
+git clone https://github.com/amerkarim996/Amer-Karim-Algebra-Project.git
 cd Amer-Karim-Algebra-Project
 node test.js       # the original smoke test
 node --test        # 14 test groups
